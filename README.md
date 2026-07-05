@@ -2,73 +2,120 @@
 
 ## Overview
 
-This project is a simple Tic-Tac-Toe game developed in Java. It focuses entirely on the game logic and runs in the console without a graphical user interface (GUI). The project demonstrates the core concepts of object-oriented programming and game development using Java.
+This project is a simple console-based Tic-Tac-Toe game developed in Java. It is built using object-oriented programming principles and focuses entirely on the game logic without any graphical user interface (GUI).
+
+Players take turns entering the row and column where they want to place their mark. The game automatically checks for a winner or a draw after each move.
 
 ## Features
 
-* Two-player gameplay
-* Turn-based game logic
-* Input validation
-* Win detection for rows, columns, and diagonals
-* Draw detection
-* Console-based interface
-* Clean and modular Java code
+* Console-based gameplay
+* Two-player mode (Player X and Player O)
+* Object-oriented design
+* Input validation for invalid or occupied positions
+* Automatic turn switching
+* Win detection for:
+
+  * Rows
+  * Columns
+  * Primary diagonal
+  * Secondary diagonal
+* Draw detection when the board is full
+* Simple and easy-to-understand Java implementation
 
 ## Project Structure
 
 ```text
 src/
-├── module-info.java
 └── tictactoe/
-    ├── Board.java
-    ├── Game.java
-    ├── Player.java
     └── mainmethod.java
 ```
+
+### Classes
+
+#### `Player`
+
+An enum representing the two players:
+
+* `X`
+* `O`
+
+#### `Board`
+
+Handles all board-related operations, including:
+
+* Initializing the board
+* Displaying the board
+* Placing moves
+* Checking for a winner
+* Detecting a draw
+
+#### `Game`
+
+Controls the game loop by:
+
+* Managing player turns
+* Accepting user input
+* Validating moves
+* Checking for wins or draws
+* Switching players
+
+#### `mainmethod`
+
+The entry point of the application that starts the game.
+
+## How to Play
+
+1. Run the program.
+2. Player **X** starts first.
+3. Enter the row and column numbers (0–2) separated by a space.
+
+Example:
+
+```text
+Player X Enter row and column:
+1 2
+```
+
+Board Example:
+
+```text
+X|O|-
+-|-|X
+O|X|-
+```
+
+The game ends when:
+
+* A player gets three marks in a row, column, or diagonal.
+* All cells are filled, resulting in a draw.
 
 ## Technologies Used
 
 * Java
 * Eclipse IDE
-
-## How to Run
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/rehanarshad962/tic-tac-toe.git
-```
-
-2. Open the project in Eclipse or any Java IDE.
-
-3. Compile and run `mainmethod.java`.
-
-Alternatively, using the command line:
-
-```bash
-javac src/tictactoe/*.java
-java tictactoe.mainmethod
-```
-
-## Learning Objectives
-
-This project was created to practice:
-
 * Object-Oriented Programming (OOP)
+
+## Concepts Demonstrated
+
 * Classes and Objects
+* Enums
 * Encapsulation
-* Control Flow
-* Arrays
-* Methods
-* Basic Java project organization
+* Arrays (2D Array)
+* Loops
+* Conditional Statements
+* User Input using `Scanner`
+* Method Design
+* Game Logic Implementation
 
 ## Future Improvements
 
-* Graphical User Interface (GUI)
-* Single-player mode with AI
-* Score tracking
-* Better input handling
+* Graphical User Interface (Swing or JavaFX)
+* Single-player mode against the computer
+* Minimax AI implementation
+* Input exception handling
 * Restart game option
+* Scoreboard
+* Better board formatting
 
 ## Author
 
@@ -78,4 +125,4 @@ GitHub: https://github.com/rehanarshad962
 
 ## License
 
-This project is intended for educational and learning purposes.
+This project is created for learning and educational purposes.
