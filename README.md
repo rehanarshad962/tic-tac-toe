@@ -119,7 +119,7 @@ The game ends when:
 
 ## Author
 
-**Rehan Arshad**
+**M Rehan**
 
 GitHub: https://github.com/rehanarshad962
 
